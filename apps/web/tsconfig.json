@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@demo/domain-sdk": ["../../packages/domain-sdk/src/index"],
+      "@demo/feature-alerts": ["../../packages/feature-alerts/src/index"],
+      "@demo/feature-dashboard": ["../../packages/feature-dashboard/src/index"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

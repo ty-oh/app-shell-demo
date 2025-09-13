@@ -1,0 +1,43 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sw?
+
+# Env files
+.env
+.env.*.local
+
+# Test coverage
+coverage/
+
+# Logs
+logs
+*.log
+*.out
+*.pid
+*.gz
+
+# Turborepo / pnpm
+.pnpm-store/
+.turbo/
+
+# Typescript build cache
+*.tsbuildinfo
+
+# Vite
+vite.config.ts.timestamp-*
