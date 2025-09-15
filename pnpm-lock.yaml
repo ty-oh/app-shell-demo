@@ -89,6 +89,9 @@ importers:
 
   packages/feature-alerts:
     dependencies:
+      '@demo/domain-sdk':
+        specifier: workspace:*
+        version: link:../domain-sdk
       react:
         specifier: '>=18'
         version: 19.1.1
@@ -101,6 +104,9 @@ importers:
 
   packages/feature-dashboard:
     dependencies:
+      '@demo/domain-sdk':
+        specifier: workspace:*
+        version: link:../domain-sdk
       react:
         specifier: '>=18'
         version: 19.1.1
